@@ -1,0 +1,25 @@
+## Blog Posts
+
+* [TMP: Sequence to sequence learning with neural networks](https://blog.acolyer.org/2016/06/02/sequence-to-sequence-learning-with-neural-networks/)
+* [TMP: Distributed representations of sentences and documents](https://blog.acolyer.org/2016/06/01/distributed-representations-of-sentences-and-documents/)
+* [TMP: Semi-supervised sequence learning](https://blog.acolyer.org/2016/06/03/semi-supervised-sequence-learning/)
+* [Wild ML: Understanding Convolutional Neural Networks for NLP](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)
+* Wild ML: Deep Learning for Chatbots
+  * [Part 1 – Introduction](http://www.wildml.com/2016/04/deep-learning-for-chatbots-part-1-introduction/)
+* Wild ML: Recurrent Neural Network Tutorial
+  * [Part 1 – Introduction to RNNs](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/)
+  * [Part 2 – Implementing a RNN with Python, Numpy and Theano](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/)
+  * [Part 3 – Backpropagation Through Time and Vanishing Gradients](http://www.wildml.com/2015/10/recurrent-neural-networks-tutorial-part-3-backpropagation-through-time-and-vanishing-gradients/)
+  * [Part 4 – Implementing a GRU/LSTM RNN with Python and Theano](http://www.wildml.com/2015/10/recurrent-neural-network-tutorial-part-4-implementing-a-grulstm-rnn-with-python-and-theano/)
+
+## Papers
+
+* [Deep API learning](http://arxiv.org/abs/1605.08535)
+* [Sequence to sequence learning with neural networks](https://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf)
+* [Text Understanding from Scratch](https://arxiv.org/abs/1502.01710)
+* [Distributed representations of sentences and documents](https://cs.stanford.edu/~quocle/paragraph_vector.pdf)
+* [Semi-supervised sequence learning](https://papers.nips.cc/paper/5949-semi-supervised-sequence-learning.pdf)
+
+## Videos
+
+* [Recurrent Neural Networks for Text Analysis](https://www.youtube.com/watch?v=VINCQghQRuM): explains essential tricks for making recurrent neural nets work for analysing text
