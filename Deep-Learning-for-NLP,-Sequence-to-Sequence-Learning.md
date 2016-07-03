@@ -3,6 +3,7 @@
 * [TMP: Sequence to sequence learning with neural networks](https://blog.acolyer.org/2016/06/02/sequence-to-sequence-learning-with-neural-networks/)
 * [TMP: Distributed representations of sentences and documents](https://blog.acolyer.org/2016/06/01/distributed-representations-of-sentences-and-documents/)
 * [TMP: Semi-supervised sequence learning](https://blog.acolyer.org/2016/06/03/semi-supervised-sequence-learning/)
+* [TMP: Incorporating (a) copying mechanism in sequence to sequence learning](https://blog.acolyer.org/2016/06/30/incorporating-a-copying-mechanism-in-sequence-to-sequence-learning/): How to make deep translation models cope with words not in its vocabulary (e.g. names, technical terms)
 * [Wild ML: Understanding Convolutional Neural Networks for NLP](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)
 * Wild ML: Deep Learning for Chatbots
   * [Part 1 – Introduction](http://www.wildml.com/2016/04/deep-learning-for-chatbots-part-1-introduction/)
@@ -21,6 +22,8 @@
 * [Text Understanding from Scratch](https://arxiv.org/abs/1502.01710)
 * [Distributed representations of sentences and documents](https://cs.stanford.edu/~quocle/paragraph_vector.pdf)
 * [Semi-supervised sequence learning](https://papers.nips.cc/paper/5949-semi-supervised-sequence-learning.pdf)
+* [Incorporating (a) copying mechanism in sequence to sequence learning](https://arxiv.org/pdf/1603.06393v3.pdf)
+* [Neural machine translation by jointly learning to align and translate](https://arxiv.org/pdf/1409.0473v7.pdf): Shows how to translate long sentences with sequence-to-sequence learning by introducing context annotations, which can hold part of the hidden state
 
 ## Videos
 
