@@ -1,0 +1,1 @@
+* M. Ganesalingam, W. T. Gowers: [A fully automatic problem solver with human-style output](https://arxiv.org/abs/1309.4501)
