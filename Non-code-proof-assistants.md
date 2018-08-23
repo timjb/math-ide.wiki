@@ -1,0 +1,4 @@
+* [Quantomatic](https://quantomatic.github.io/index.html)
+  > Quantomatic is a diagrammatic proof assistant, meaning it provides machine-support for reasoning with diagrammatic languages. It allows users to draw diagrams and build up proofs using diagrammatic rewrite rules.
+* [Globular](https://ncatlab.org/nlab/show/Globular)
+  > Globular is a web-based proof assistant for finitely-presented semistrict globular higher categories. It allows one to formalize higher-categorical proofs in finitely-presented n-categories, visualize them as string diagrams, and share them with collaborators, or with the world.
